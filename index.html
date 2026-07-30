@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Nagar Seva | Citizen Civic Reporting Portal</title>
+  <meta
+    name="description"
+    content="Smart Nagar Seva is a static Smart City complaint management demonstration portal for reporting and tracking civic issues."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW0FSU+m+qzIYXK8B4W1iRWeTOYhMXrpPDSVY+8+kNtdQ=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar__content">
+      <p>Together, let’s build a cleaner, safer and smarter city.</p>
+      <p>Smart Nagar Municipal Council</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Smart Nagar Seva home">
+        <span class="brand__logo" aria-hidden="true">
+          <i class="fa-solid fa-city"></i>
+        </span>
+        <span>
+          <strong>Smart Nagar Seva</strong>
+          <small>Your Voice. Your City. Your Responsibility.</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-panel" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#report">Report an Issue</a></li>
+          <li><a href="#track">Track Complaint</a></li>
+          <li><a href="#dashboard">City Dashboard</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="language-switch" type="button" aria-label="Language options">
+            English | हिन्दी
+          </button>
+          <a class="button button--primary" href="#report">Report Now</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">Smart Cities India Academic Project</span>
+          <h1>See a Problem? Report It. Improve Your City.</h1>
+          <p>
+            Report potholes, garbage, damaged streetlights, water leakage, drainage problems
+            and other civic issues directly through one simple platform.
+          </p>
+          <div class="hero__cta">
+            <a class="button button--primary" href="#report">Report an Issue</a>
+            <a class="button button--secondary" href="#track">Track Complaint</a>
+          </div>
+          <div class="hero__trust">
+            <span>Fast reporting</span>
+            <span>Transparent tracking</span>
+            <span>Better city services</span>
+          </div>
+          <div class="hero__taglines">
+            <p>"Your Voice. Your City. Your Responsibility."</p>
+            <p>"आपकी शिकायत, बेहतर शहर की शुरुआत"</p>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="city-illustration" aria-label="Illustration of a modern Indian city">
+            <div class="skyline skyline--1"></div>
+            <div class="skyline skyline--2"></div>
+            <div class="road"></div>
+            <div class="bus"></div>
+            <div class="tree tree--1"></div>
+            <div class="tree tree--2"></div>
+            <div class="tree tree--3"></div>
+            <div class="lamp lamp--1"></div>
+            <div class="lamp lamp--2"></div>
+            <div class="bin"></div>
+            <div class="citizen citizen--1"></div>
+            <div class="citizen citizen--2"></div>
+          </div>
+
+          <aside class="live-card">
+            <span class="live-card__badge">Live Complaint Snapshot</span>
+            <h2>Complaint ID: SNC-2026-1048</h2>
+            <ul>
+              <li><strong>Issue:</strong> Garbage Collection</li>
+              <li><strong>Location:</strong> Ward 12, Smart Nagar</li>
+              <li><strong>Status:</strong> <span class="status status--progress">In Progress</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">City Statistics</span>
+          <h2>Reliable civic reporting with measurable impact</h2>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-card__icon"><i class="fa-solid fa-file-circle-exclamation"></i></div>
+            <strong class="stat-card__value" data-target="1284">0</strong>
+            <span>Issues Reported</span>
+            <div class="progress-line"><span style="width: 86%;"></span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-card__icon"><i class="fa-solid fa-circle-check"></i></div>
+            <strong class="stat-card__value" data-target="926">0</strong>
+            <span>Issues Resolved</span>
+            <div class="progress-line"><span style="width: 72%;"></span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-card__icon"><i class="fa-solid fa-chart-line"></i></div>
+            <strong class="stat-card__value stat-card__value--suffix" data-target="72">0</strong>
+            <span>Resolution Rate</span>
+            <div class="progress-line"><span style="width: 72%;"></span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-card__icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <strong class="stat-card__value" data-target="24">0</strong>
+            <span>Municipal Wards Connected</span>
+            <div class="progress-line"><span style="width: 100%;"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="report section" id="report">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Report An Issue</span>
+          <h2>Register civic problems in a few easy steps</h2>
+          <p>Share the issue details, upload a photo and submit your complaint for municipal review.</p>
+        </div>
+
+        <div class="report-layout">
+          <form class="report-form card" id="complaint-form" novalidate>
+            <div class="form-section-title">
+              <h3>Citizen Information</h3>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" name="fullName" type="text" required>
+                <small class="error-message"></small>
+              </div>
+              <div class="field">
+                <label for="mobile">Mobile Number</label>
+                <input id="mobile" name="mobile" type="tel" inputmode="numeric" maxlength="10" required>
+                <small class="error-message"></small>
+              </div>
+              <div class="field">
+                <label for="email">Email Address <span>(Optional)</span></label>
+                <input id="email" name="email" type="email">
+                <small class="error-message"></small>
+              </div>
+              <div class="field">
+                <label for="ward">Ward Number</label>
+                <input id="ward" name="ward" type="number" min="1" max="24" required>
+                <small class="error-message"></small>
+              </div>
+              <div class="field field--full">
+                <label for="address">Complete Address</label>
+                <textarea id="address" name="address" rows="3" required></textarea>
+                <small class="error-message"></small>
+              </div>
+            </div>
+
+            <div class="form-section-title">
+              <h3>Issue Information</h3>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="category">Issue Category</label>
+                <select id="category" name="category" required>
+                  <option value="">Select category</option>
+                  <option>Pothole or Damaged Road</option>
+                  <option>Garbage or Waste Collection</option>
+                  <option>Water Leakage</option>
+                  <option>Drainage or Sewage</option>
+                  <option>Damaged Streetlight</option>
+                  <option>Traffic Signal Problem</option>
+                  <option>Illegal Parking</option>
+                  <option>Public Safety</option>
+                  <option>Park Maintenance</option>
+                  <option>Air or Noise Pollution</option>
+                  <option>Stray Animal Issue</option>
+                  <option>Other Civic Issue</option>
+                </select>
+                <small class="error-message"></small>
+              </div>
+              <div class="field">
+                <label for="title">Issue Title</label>
+                <input id="title" name="title" type="text" required>
+                <small class="error-message"></small>
+              </div>
+              <div class="field field--full">
+                <label for="description">Detailed Description</label>
+                <textarea id="description" name="description" rows="4" required></textarea>
+                <small class="error-message"></small>
+              </div>
+              <div class="field">
+                <label for="priority">Issue Priority</label>
+                <select id="priority" name="priority" required>
+                  <option value="">Select priority</option>
+                  <option>Normal</option>
+                  <option>Important</option>
+                  <option>Urgent</option>
+                </select>
+                <small class="error-message"></small>
+              </div>
+              <div class="field">
+                <label for="observationDate">Date of Observation</label>
+                <input id="observationDate" name="observationDate" type="date" required>
+                <small class="error-message"></small>
+              </div>
+              <div class="field field--full">
+                <label for="landmark">Location or Landmark</label>
+                <input id="landmark" name="landmark" type="text" required>
+                <small class="error-message"></small>
+              </div>
+            </div>
+
+            <div class="upload-box" id="upload-box">
+              <input id="photo" name="photo" type="file" accept=".jpg,.jpeg,.png" hidden>
+              <div class="upload-box__content">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <h3>Upload a clear photo of the issue</h3>
+                <p>Supports JPG, JPEG and PNG files.</p>
+                <button class="button button--secondary" type="button" id="upload-trigger">Choose Photo</button>
+              </div>
+              <div class="upload-preview" id="upload-preview" hidden>
+                <img id="preview-image" alt="Selected complaint preview">
+                <div class="upload-preview__info">
+                  <strong id="file-name"></strong>
+                  <span class="success-inline" id="upload-success">Photo added successfully</span>
+                  <button class="button button--ghost" type="button" id="remove-image">Remove Image</button>
+                </div>
+              </div>
+            </div>
+            <small class="error-message error-message--upload" id="photo-error"></small>
+
+            <div class="location-panel">
+              <div class="location-panel__actions">
+                <div>
+                  <h3>Location Details</h3>
+                  <p>Use device location if available or enter the place manually.</p>
+                </div>
+                <button class="button button--secondary" type="button" id="get-location">Use My Current Location</button>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="manualLocation">Manual Location</label>
+                  <input id="manualLocation" name="manualLocation" type="text" placeholder="Example: Near City Market Bus Stop">
+                  <small class="error-message"></small>
+                </div>
+                <div class="field">
+                  <label for="coordinates">Latitude / Longitude</label>
+                  <input id="coordinates" name="coordinates" type="text" readonly placeholder="Coordinates will appear here">
+                </div>
+              </div>
+              <div class="map-demo">
+                <div class="map-demo__grid">
+                  <span class="map-zone map-zone--office">Municipal Office</span>
+                  <span class="map-zone map-zone--market">Market</span>
+                  <span class="map-zone map-zone--school">School</span>
+                  <span class="map-zone map-zone--park">Park</span>
+                  <span class="map-zone map-zone--hospital">Hospital</span>
+                  <span class="map-zone map-zone--residential">Residential Area</span>
+                  <span class="map-pin map-pin--blue" style="top: 25%; left: 32%;"></span>
+                  <span class="map-pin map-pin--orange" style="top: 58%; left: 65%;"></span>
+                  <span class="map-pin map-pin--green" style="top: 42%; left: 78%;"></span>
+                </div>
+              </div>
+            </div>
+
+            <label class="checkbox">
+              <input id="declaration" name="declaration" type="checkbox" required>
+              <span>I confirm that the provided information is correct and the uploaded photo represents a genuine civic issue.</span>
+            </label>
+            <small class="error-message" id="declaration-error"></small>
+
+            <button class="button button--primary button--wide" type="submit">Submit Complaint</button>
+          </form>
+
+          <aside class="report-side">
+            <div class="card info-card">
+              <span class="eyebrow">Why citizens use Smart Nagar Seva</span>
+              <ul class="feature-list">
+                <li><i class="fa-solid fa-check"></i> Direct complaint registration without paperwork</li>
+                <li><i class="fa-solid fa-check"></i> Local ward-level issue visibility</li>
+                <li><i class="fa-solid fa-check"></i> Easy photo evidence for better municipal review</li>
+                <li><i class="fa-solid fa-check"></i> Track progress using a complaint ID</li>
+              </ul>
+            </div>
+
+            <div class="card recent-submissions">
+              <div class="card-header">
+                <h3>Recently Submitted Complaints</h3>
+                <span>From this browser</span>
+              </div>
+              <div id="recent-submissions-list" class="recent-list">
+                <p class="empty-state">No recent submissions yet. Your submitted complaints will appear here.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">How It Works</span>
+          <h2>Simple steps for better city services</h2>
+        </div>
+        <div class="steps">
+          <article class="step-card">
+            <span class="step-card__number">1</span>
+            <i class="fa-solid fa-magnifying-glass-location"></i>
+            <h3>Identify the Issue</h3>
+            <p>Notice a civic problem in your area.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__number">2</span>
+            <i class="fa-solid fa-file-pen"></i>
+            <h3>Upload Details</h3>
+            <p>Add the issue description, location and a clear photograph.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__number">3</span>
+            <i class="fa-solid fa-building-circle-check"></i>
+            <h3>Municipal Review</h3>
+            <p>The complaint is assigned to the concerned city department.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__number">4</span>
+            <i class="fa-solid fa-route"></i>
+            <h3>Track Resolution</h3>
+            <p>Use your complaint ID to follow the progress.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories section" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Issue Categories</span>
+          <h2>Report the issue under the right service category</h2>
+        </div>
+        <div class="category-grid">
+          <article class="category-card">
+            <i class="fa-solid fa-road"></i>
+            <h3>Roads and Potholes</h3>
+            <p>Damaged roads, broken pavements and unsafe public routes.</p>
+            <span>85 active complaints</span>
+            <a href="#report">Report Issue</a>
+          </article>
+          <article class="category-card">
+            <i class="fa-solid fa-trash-can"></i>
+            <h3>Waste Management</h3>
+            <p>Garbage overflow, missed collection and illegal dumping.</p>
+            <span>68 active complaints</span>
+            <a href="#report">Report Issue</a>
+          </article>
+          <article class="category-card">
+            <i class="fa-solid fa-faucet-drip"></i>
+            <h3>Water Supply</h3>
+            <p>Leakages, pipeline damage and supply disruptions.</p>
+            <span>51 active complaints</span>
+            <a href="#report">Report Issue</a>
+          </article>
+          <article class="category-card">
+            <i class="fa-solid fa-water"></i>
+            <h3>Drainage and Sewage</h3>
+            <p>Overflowing drains, blockages and sewage issues.</p>
+            <span>39 active complaints</span>
+            <a href="#report">Report Issue</a>
+          </article>
+          <article class="category-card">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Streetlights</h3>
+            <p>Non-functional poles, broken fixtures and dark zones.</p>
+            <span>45 active complaints</span>
+            <a href="#report">Report Issue</a>
+          </article>
+          <article class="category-card">
+            <i class="fa-solid fa-traffic-light"></i>
+            <h3>Traffic Management</h3>
+            <p>Faulty signals, heavy bottlenecks and unsafe crossings.</p>
+            <span>27 active complaints</span>
+            <a href="#report">Report Issue</a>
+          </article>
+          <article class="category-card">
+            <i class="fa-solid fa-shield-heart"></i>
+            <h3>Public Safety</h3>
+            <p>Unsafe spots, damaged barricades and urgent local hazards.</p>
+            <span>22 active complaints</span>
+            <a href="#report">Report Issue</a>
+          </article>
+          <article class="category-card">
+            <i class="fa-solid fa-tree-city"></i>
+            <h3>Parks and Environment</h3>
+            <p>Park maintenance, pollution and green area upkeep.</p>
+            <span>18 active complaints</span>
+            <a href="#report">Report Issue</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="track section" id="track">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Track Complaint</span>
+          <h2>Follow the progress of your civic complaint</h2>
+        </div>
+        <div class="track-panel card">
+          <form id="track-form" class="track-form">
+            <div class="field">
+              <label for="trackComplaintId">Complaint ID</label>
+              <input id="trackComplaintId" name="trackComplaintId" type="text" placeholder="Example: SNC-2026-1003" required>
+            </div>
+            <div class="field">
+              <label for="trackMobile">Mobile Number</label>
+              <input id="trackMobile" name="trackMobile" type="tel" placeholder="Enter registered mobile number">
+            </div>
+            <button class="button button--primary" type="submit">Track Complaint</button>
+          </form>
+
+          <div id="tracking-result" class="tracking-result" aria-live="polite">
+            <p class="empty-state">Enter a sample complaint ID such as SNC-2026-1001 to view tracking details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard section" id="dashboard">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Smart City Dashboard</span>
+          <h2>Lightweight municipal overview for demonstration</h2>
+        </div>
+
+        <div class="dashboard-summary">
+          <article class="summary-card">
+            <span>New Complaints</span>
+            <strong>74</strong>
+          </article>
+          <article class="summary-card">
+            <span>Pending Complaints</span>
+            <strong>118</strong>
+          </article>
+          <article class="summary-card">
+            <span>In-Progress Complaints</span>
+            <strong>93</strong>
+          </article>
+          <article class="summary-card">
+            <span>Resolved Complaints</span>
+            <strong>926</strong>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="card chart-card">
+            <div class="card-header">
+              <h3>Complaints by Category</h3>
+              <span>Static demo data</span>
+            </div>
+            <div class="bar-chart" id="bar-chart"></div>
+          </div>
+
+          <div class="card ward-card">
+            <div class="card-header">
+              <h3>Ward Distribution</h3>
+              <span>High complaint wards</span>
+            </div>
+            <ul class="ward-list">
+              <li><span>Ward 4</span><strong>28 complaints</strong></li>
+              <li><span>Ward 8</span><strong>19 complaints</strong></li>
+              <li><span>Ward 12</span><strong>35 complaints</strong></li>
+              <li><span>Ward 15</span><strong>23 complaints</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card table-card">
+          <div class="card-header">
+            <h3>Recent Complaints</h3>
+            <span>Municipal monitoring table</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Complaint ID</th>
+                  <th>Issue</th>
+                  <th>Ward</th>
+                  <th>Date</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                  <th>View</th>
+                </tr>
+              </thead>
+              <tbody id="recent-complaints-table"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="city-map section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">City Map</span>
+          <h2>Visual map of civic issue locations across Smart Nagar</h2>
+        </div>
+
+        <div class="city-map__layout">
+          <div class="city-map__board card">
+            <div class="city-map__canvas" id="city-map-canvas">
+              <div class="zone zone--municipal">Municipal Office</div>
+              <div class="zone zone--hospital">Hospital</div>
+              <div class="zone zone--school">School</div>
+              <div class="zone zone--police">Police Station</div>
+              <div class="zone zone--market">Market</div>
+              <div class="zone zone--residential">Residential Area</div>
+              <div class="zone zone--park">Park</div>
+              <div class="zone zone--bus">Bus Stand</div>
+              <div class="zone zone--water">Water Facility</div>
+              <div class="zone zone--waste">Waste Collection Centre</div>
+              <button class="city-marker city-marker--red" type="button" data-marker="0" style="top: 20%; left: 65%;" aria-label="Urgent issue marker"></button>
+              <button class="city-marker city-marker--orange" type="button" data-marker="1" style="top: 34%; left: 33%;" aria-label="In progress issue marker"></button>
+              <button class="city-marker city-marker--green" type="button" data-marker="2" style="top: 64%; left: 48%;" aria-label="Resolved issue marker"></button>
+              <button class="city-marker city-marker--blue" type="button" data-marker="3" style="top: 54%; left: 76%;" aria-label="New issue marker"></button>
+              <div class="marker-popup" id="marker-popup" hidden></div>
+            </div>
+          </div>
+
+          <div class="card legend-card">
+            <h3>Marker Legend</h3>
+            <ul class="legend-list">
+              <li><span class="legend-dot legend-dot--red"></span>Urgent</li>
+              <li><span class="legend-dot legend-dot--orange"></span>In Progress</li>
+              <li><span class="legend-dot legend-dot--green"></span>Resolved</li>
+              <li><span class="legend-dot legend-dot--blue"></span>New Complaint</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="resolved section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Recently Resolved Issues</span>
+          <h2>Examples of civic improvements after complaint resolution</h2>
+        </div>
+        <div class="resolved-grid">
+          <article class="resolved-card">
+            <div class="before-after">
+              <div class="placeholder placeholder--before">Before</div>
+              <div class="placeholder placeholder--after">After</div>
+            </div>
+            <h3>Pothole repaired near City Market</h3>
+            <p>Main Market Road, Ward 4</p>
+            <div class="resolved-meta">
+              <span>Resolution Time: 3 days</span>
+              <span>Department: Roads Department</span>
+              <span class="status status--resolved">Resolved</span>
+            </div>
+          </article>
+          <article class="resolved-card">
+            <div class="before-after">
+              <div class="placeholder placeholder--before">Before</div>
+              <div class="placeholder placeholder--after">After</div>
+            </div>
+            <h3>Garbage cleared from Ward 8</h3>
+            <p>Shanti Nagar Community Lane</p>
+            <div class="resolved-meta">
+              <span>Resolution Time: 2 days</span>
+              <span>Department: Sanitation Wing</span>
+              <span class="status status--resolved">Resolved</span>
+            </div>
+          </article>
+          <article class="resolved-card">
+            <div class="before-after">
+              <div class="placeholder placeholder--before">Before</div>
+              <div class="placeholder placeholder--after">After</div>
+            </div>
+            <h3>Streetlight restored near Government School</h3>
+            <p>Ward 6, School Road</p>
+            <div class="resolved-meta">
+              <span>Resolution Time: 1 day</span>
+              <span>Department: Electrical Cell</span>
+              <span class="status status--resolved">Resolved</span>
+            </div>
+          </article>
+          <article class="resolved-card">
+            <div class="before-after">
+              <div class="placeholder placeholder--before">Before</div>
+              <div class="placeholder placeholder--after">After</div>
+            </div>
+            <h3>Water leakage repaired in Shanti Nagar</h3>
+            <p>Ward 12, Station Road</p>
+            <div class="resolved-meta">
+              <span>Resolution Time: 4 days</span>
+              <span>Department: Jal Seva Division</span>
+              <span class="status status--resolved">Resolved</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact section">
+      <div class="container impact__layout">
+        <div class="impact__content">
+          <span class="eyebrow">Citizen Impact</span>
+          <h2>Citizens and Government, Working Together</h2>
+          <p>
+            Smart cities are built when citizens actively participate in improving their
+            neighbourhoods.
+          </p>
+        </div>
+        <div class="impact__benefits">
+          <div class="benefit-card"><i class="fa-solid fa-bolt"></i><span>Faster complaint reporting</span></div>
+          <div class="benefit-card"><i class="fa-solid fa-binoculars"></i><span>Transparent complaint status</span></div>
+          <div class="benefit-card"><i class="fa-solid fa-scale-balanced"></i><span>Better municipal accountability</span></div>
+          <div class="benefit-card"><i class="fa-solid fa-leaf"></i><span>Cleaner public spaces</span></div>
+          <div class="benefit-card"><i class="fa-solid fa-road-circle-check"></i><span>Safer roads</span></div>
+          <div class="benefit-card"><i class="fa-solid fa-building-user"></i><span>Improved urban services</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="emergency section">
+      <div class="container">
+        <div class="emergency-card">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <h2>Emergency Information</h2>
+            <p>
+              This platform is intended for regular civic complaints. For emergencies, contact the
+              relevant emergency service immediately.
+            </p>
+          </div>
+          <ul class="emergency-list">
+            <li>Police: <strong>112</strong></li>
+            <li>Fire: <strong>101</strong></li>
+            <li>Ambulance: <strong>108</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about__layout">
+        <div class="about__content">
+          <span class="eyebrow">About Smart Nagar Seva</span>
+          <h2>A student demonstration of citizen-first smart governance</h2>
+          <p>
+            Smart Nagar Seva is a citizen-focused platform designed to improve communication between
+            city residents and municipal departments. It enables residents to report civic problems,
+            upload visual evidence and track the progress of their complaints.
+          </p>
+        </div>
+        <div class="about__points card">
+          <div><i class="fa-solid fa-landmark-flag"></i><span>Smart governance</span></div>
+          <div><i class="fa-solid fa-users"></i><span>Citizen participation</span></div>
+          <div><i class="fa-solid fa-laptop-file"></i><span>Digital public services</span></div>
+          <div><i class="fa-solid fa-recycle"></i><span>Environmental sustainability</span></div>
+          <div><i class="fa-solid fa-eye"></i><span>Transparent administration</span></div>
+          <div><i class="fa-solid fa-stopwatch"></i><span>Faster issue resolution</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently asked questions for citizens</h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Can I report multiple issues from the same area?
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Submit separate complaints so that each issue can be assigned to the correct municipal department.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Do I need to upload a photo?
+            </button>
+            <div class="faq-answer">
+              <p>A photo is strongly recommended because it helps the municipal team verify the issue more quickly.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              How do I track a submitted complaint?
+            </button>
+            <div class="faq-answer">
+              <p>Use your generated complaint ID in the Track Complaint section to view the status timeline and details.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Is this connected to a real government backend?
+            </button>
+            <div class="faq-answer">
+              <p>No. This is a college demonstration website built for academic presentation and learning purposes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact__layout">
+        <div class="contact__info">
+          <span class="eyebrow">Contact</span>
+          <h2>Reach Smart Nagar Municipal Council</h2>
+          <div class="contact-card card">
+            <p><i class="fa-solid fa-location-dot"></i> Smart Nagar Municipal Office, Civic Plaza, Ward 5, Madhavpur, India</p>
+            <p><i class="fa-solid fa-phone-volume"></i> Helpline: 1800-120-2026</p>
+            <p><i class="fa-solid fa-envelope"></i> Email: help@smartnagarseva.in</p>
+            <p><i class="fa-solid fa-clock"></i> Office Timings: Monday to Saturday, 9:30 AM to 6:00 PM</p>
+          </div>
+        </div>
+
+        <form class="contact-form card" id="contact-form" novalidate>
+          <div class="field">
+            <label for="contactName">Name</label>
+            <input id="contactName" name="contactName" type="text" required>
+            <small class="error-message"></small>
+          </div>
+          <div class="field">
+            <label for="contactEmail">Email</label>
+            <input id="contactEmail" name="contactEmail" type="email" required>
+            <small class="error-message"></small>
+          </div>
+          <div class="field">
+            <label for="contactSubject">Subject</label>
+            <input id="contactSubject" name="contactSubject" type="text" required>
+            <small class="error-message"></small>
+          </div>
+          <div class="field">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+            <small class="error-message"></small>
+          </div>
+          <button class="button button--primary" type="submit">Send Message</button>
+          <p id="contact-success" class="success-inline" hidden>Your demonstration message has been recorded successfully.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand brand--footer">
+          <span class="brand__logo" aria-hidden="true"><i class="fa-solid fa-city"></i></span>
+          <span>
+            <strong>Smart Nagar Seva</strong>
+            <small>Citizen civic reporting platform for a smarter and cleaner city.</small>
+          </span>
+        </div>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#report">Report an Issue</a></li>
+          <li><a href="#track">Track Complaint</a></li>
+          <li><a href="#dashboard">City Dashboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Civic Services</h3>
+        <ul>
+          <li><a href="#categories">Waste Management</a></li>
+          <li><a href="#categories">Road Maintenance</a></li>
+          <li><a href="#categories">Streetlight Repair</a></li>
+          <li><a href="#categories">Drainage Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Important Contacts</h3>
+        <ul>
+          <li>Police: 112</li>
+          <li>Fire: 101</li>
+          <li>Ambulance: 108</li>
+          <li>Helpline: 1800-120-2026</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Information</h3>
+        <ul>
+          <li><a href="#about">Privacy Policy</a></li>
+          <li><a href="#about">Terms and Conditions</a></li>
+          <li><a href="#about">Accessibility</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Smart Nagar Municipal Council. This website is a student demonstration project.</p>
+      <p>Designed for the Smart Cities India academic project.</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modal-overlay" hidden></div>
+  <div class="success-modal" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <button class="modal-close" id="modal-close" type="button" aria-label="Close success modal">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="success-modal__icon"><i class="fa-solid fa-circle-check"></i></div>
+    <h2 id="modal-title">Complaint submitted successfully!</h2>
+    <p id="success-message"></p>
+    <div class="success-modal__actions">
+      <a class="button button--primary" href="#track" id="track-from-modal">Track Complaint</a>
+      <button class="button button--secondary" id="submit-another" type="button">Submit Another Issue</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
